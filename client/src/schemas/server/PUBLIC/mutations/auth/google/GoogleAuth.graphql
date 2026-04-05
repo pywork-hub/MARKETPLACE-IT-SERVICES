@@ -1,0 +1,5 @@
+mutation GoogleAuth($code: String!) {
+	googleAuth(code: $code) {
+		...CurrentUser
+	}
+}

@@ -1,0 +1,56 @@
+.wrapper {
+	@apply relative w-full text-white;
+
+	&.xl {
+		height: 850px;
+	}
+}
+.swiper {
+	@apply relative h-full;
+}
+.item {
+	@apply relative w-full h-full flex items-center p-20;
+
+	> img {
+		@apply image-like-bg -z-1;
+	}
+}
+.box {
+	@apply relative z-2;
+	max-width: 800px;
+}
+.caption {
+	@apply uppercase font-semibold mb-4;
+	letter-spacing: 0.7px;
+}
+.heading {
+	@apply font-semibold leading-sm mb-1.5;
+	font-size: 80px;
+}
+.description {
+	@apply leading-xl font-medium mb-6;
+	font-size: 18px;
+}
+.button {
+	@apply btn-blue w-fit h-14 px-10 font-medium;
+	border-radius: 8px;
+}
+.overlay {
+	@apply w-full h-full absolute top-0 bottom-0 left-0 right-0 z-1;
+	background: #000000;
+	background: linear-gradient(
+		90deg,
+		rgba(0, 0, 0, 0.4) 0%,
+		rgba(255, 255, 255, 0) 100%
+	);
+}
+.dots {
+	@apply w-full pb-10 flex items-center justify-center gap-2 absolute bottom-0 left-0 right-0 z-1;
+}
+.dot {
+	@apply min-w-3.5 max-w-3.5 min-h-3.5 max-h-3.5 border-2 border-blue bg-transparent rounded-full cursor-pointer transition-colors;
+
+	&.current {
+		@apply bg-blue cursor-default;
+	}
+}

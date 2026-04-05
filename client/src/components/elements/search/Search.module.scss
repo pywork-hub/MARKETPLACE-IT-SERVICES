@@ -1,0 +1,24 @@
+.search {
+	@apply animate-fade w-full fixed top-0 left-0 right-0 flex items-center justify-between gap-7  bg-white;
+}
+.input {
+	@apply w-full h-full;
+	border-radius: inherit;
+	font-size: 15px;
+
+	&::placeholder {
+		color: #a1a1a0;
+	}
+}
+.close {
+	@apply -mr-2 p-2 transition-colors;
+
+	> svg {
+		@apply min-w-8 max-w-8 min-h-8 max-h-8;
+		stroke-width: 1.5px;
+	}
+
+	&:hover {
+		@apply text-blue;
+	}
+}

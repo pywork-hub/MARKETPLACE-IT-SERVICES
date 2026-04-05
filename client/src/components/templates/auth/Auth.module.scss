@@ -1,0 +1,148 @@
+.overlay {
+	@apply animate-fade fixed top-0 bottom-0 left-0 right-0 z-1 flex items-center justify-center;
+}
+.popup {
+	@apply relative w-full max-h-full p-10 overflow-auto border bg-white;
+	max-width: 700px;
+	border-radius: 20px;
+	border-color: #ececec;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+.close {
+	@apply ml-auto absolute top-8 right-8 transition-colors;
+
+	> svg {
+		@apply min-w-8 max-w-8 min-h-8 max-h-8;
+		stroke-width: 1.5px;
+	}
+
+	&:hover {
+		@apply text-blue;
+	}
+}
+.head {
+	@apply text-center;
+}
+.heading {
+	@apply mb-3 font-semibold;
+	font-size: 25px;
+}
+.description {
+	@apply leading-lg mb-5;
+	font-size: 15px;
+	color: #5c5c5c;
+}
+.form {
+	@apply flex flex-col gap-3;
+}
+.input,
+.field {
+	@apply px-5;
+
+	&::placeholder {
+		@apply opacity-100;
+		color: #9ca3af;
+	}
+}
+.password,
+.field,
+.submit,
+.google,
+.change {
+	@apply h-14;
+	font-size: 15px;
+	border-radius: 8px;
+}
+.password,
+.field {
+	@apply border;
+	border-color: #ececec;
+}
+.switch {
+	min-width: 46px;
+	max-width: 46px;
+
+	> svg {
+		@apply min-w-6 max-w-6 min-h-6 max-h-6;
+	}
+}
+.forgot {
+	@apply relative font-medium mt-5 text-blue;
+	font-size: 14px;
+
+	&::before {
+		@apply w-0 absolute left-0 -bottom-0.5 bg-blue;
+		content: '';
+		height: 1px;
+		transition: width 0.25s ease-out;
+	}
+
+	&:hover::before {
+		@apply w-full;
+	}
+}
+.remember {
+	@apply my-1.5 gap-2.5;
+}
+.label {
+	@apply font-normal;
+	font-size: 14px;
+}
+.checkbox {
+	width: 18px;
+	height: 18px;
+	border-color: #c3c3c3;
+
+	&:checked,
+	&:hover {
+		@apply border-black;
+	}
+
+	&:checked::after {
+		@apply h-2.5 top-0.5 left-1.5 border-black;
+		width: 5px;
+		border-width: 0 2px 2px 0;
+	}
+}
+.submit,
+.google,
+.change {
+	@apply w-full px-10 font-semibold;
+}
+.submit {
+	@apply btn-blue;
+}
+.line {
+	@apply whitespace-nowrap flex items-center gap-7 mt-2.5 mb-5;
+	font-size: 14px;
+
+	&::before,
+	&::after {
+		@apply inline-block w-full;
+		content: '';
+		height: 1px;
+		background-color: rgba(113, 116, 136, 0.1);
+	}
+}
+.google,
+.change {
+	@apply btn-gray-outline gap-2.5 border;
+
+	> svg {
+		@apply min-w-6 max-w-6 min-h-6 max-h-6;
+	}
+}
+.change {
+	@apply mt-3;
+}
+.policy {
+	@apply leading-lg text-center mt-3.5;
+	font-size: 14px;
+	color: #8c8c8c;
+}
+.loader {
+	@apply w-6 h-6;
+	border-width: 3px;
+	border-color: #e6e6e6;
+	border-left-color: #000000;
+}

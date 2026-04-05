@@ -1,0 +1,8 @@
+query DirectusLayout {
+	header {
+		...Header
+	}
+	settings {
+		...Settings
+	}
+}

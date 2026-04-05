@@ -1,0 +1,17 @@
+fragment Collection on collection {
+	is_slider
+	size
+	heading
+	excerpt
+	items {
+		type
+		item {
+			... on product {
+				...Product
+			}
+			... on category {
+				...Category
+			}
+		}
+	}
+}

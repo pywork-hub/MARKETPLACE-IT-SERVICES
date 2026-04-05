@@ -1,0 +1,13 @@
+fragment Page on page {
+	body {
+		type
+		item {
+			... on banner {
+				...Banner
+			}
+			... on collection {
+				...Collection
+			}
+		}
+	}
+}

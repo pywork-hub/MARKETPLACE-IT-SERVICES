@@ -1,0 +1,13 @@
+.container {
+	@apply w-full mx-auto;
+
+	&.full,
+	&.md {
+		padding-left: 50px;
+		padding-right: 50px;
+	}
+
+	&.md {
+		max-width: 1900px;
+	}
+}

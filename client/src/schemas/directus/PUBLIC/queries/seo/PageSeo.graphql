@@ -1,0 +1,7 @@
+query DirectusPageSeo($slug: String!) {
+	page(filter: { slug: { _eq: $slug } }) {
+		seo {
+			...Seo
+		}
+	}
+}

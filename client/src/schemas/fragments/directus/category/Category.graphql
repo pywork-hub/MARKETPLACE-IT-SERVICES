@@ -1,0 +1,8 @@
+fragment Category on category {
+	short_heading
+	subheading
+	slug
+	image {
+		...Image
+	}
+}

@@ -1,0 +1,5 @@
+mutation JwtLogin($input: JwtLoginInput!) {
+	jwtLogin(input: $input) {
+		...CurrentUser
+	}
+}

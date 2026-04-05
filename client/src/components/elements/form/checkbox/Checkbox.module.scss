@@ -1,0 +1,28 @@
+.field {
+	@apply flex items-center cursor-pointer transition-colors;
+
+	&:hover {
+		@apply text-blue;
+
+		> input {
+			@apply border-blue;
+
+			&:checked::after {
+				@apply border-blue;
+			}
+		}
+	}
+}
+.input {
+	@apply appearance-none relative p-0 border bg-transparent cursor-pointer transition-colors;
+	border-radius: 2px;
+
+	&:checked::after {
+		@apply animate-fade absolute rotate-45;
+		content: '';
+	}
+
+	&::after {
+		@apply transition-colors;
+	}
+}

@@ -1,0 +1,4 @@
+fragment File on directus_files {
+	...Image
+	type
+}

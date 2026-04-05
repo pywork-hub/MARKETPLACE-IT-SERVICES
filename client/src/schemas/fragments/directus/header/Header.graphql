@@ -1,0 +1,4 @@
+fragment Header on header {
+	marquee
+	menu
+}

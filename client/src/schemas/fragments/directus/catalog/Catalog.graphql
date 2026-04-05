@@ -1,0 +1,4 @@
+fragment Catalog on catalog {
+	per_page
+	filters
+}

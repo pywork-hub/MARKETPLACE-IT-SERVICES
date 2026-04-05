@@ -1,0 +1,76 @@
+.overlay {
+	@apply animate-fade fixed top-0 bottom-0 left-0 right-0 z-3 flex justify-end bg-black/80;
+}
+.cart {
+	@apply animate-slideFromRight w-full h-full flex flex-col bg-white;
+	max-width: 550px;
+}
+.head {
+	@apply px-7 flex items-center justify-between py-6;
+}
+.head,
+.content {
+	@apply overflow-hidden;
+}
+.heading {
+	@apply uppercase font-bold;
+	font-size: 17px;
+}
+.close {
+	@apply transition-colors;
+
+	> svg {
+		@apply w-7 h-7;
+	}
+
+	&:hover {
+		@apply text-blue;
+	}
+}
+.content {
+	@apply h-full overflow-auto;
+	padding-bottom: 125px;
+}
+.foot {
+	@apply w-full fixed bottom-0 left-0 right-0 border-t z-1 pb-5 px-8 bg-white;
+	border-top-color: #e7e7e7;
+}
+.checkout {
+	@apply btn-blue w-full h-12 gap-2.5 font-medium rounded-full;
+	font-size: 15px;
+
+	> svg {
+		@apply w-6 h-6;
+	}
+}
+.total {
+	@apply flex items-center justify-between gap-10 py-4;
+}
+.cost {
+	@apply flex items-center justify-between gap-2.5;
+}
+.discounted {
+	@apply font-bold;
+	font-size: 18px;
+	color: #25bc23;
+}
+.original {
+	@apply font-medium line-through;
+	color: #a1a1a0;
+}
+.empty {
+	@apply h-full text-center px-4 flex flex-col items-center justify-center;
+	padding-bottom: 72px;
+}
+.note {
+	@apply font-medium mb-4;
+}
+.button {
+	@apply btn-blue h-12 px-10 gap-2.5 font-medium;
+	font-size: 15px;
+	border-radius: 8px;
+
+	> svg {
+		@apply w-6 h-6;
+	}
+}

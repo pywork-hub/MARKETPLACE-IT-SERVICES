@@ -1,0 +1,57 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type CurrentUser {
+  avatar: String!
+  first_name: String!
+  last_name: String!
+  username: String!
+}
+
+input JwtLoginInput {
+  email: String!
+  is_remember: Boolean
+  password: String!
+}
+
+input JwtRegisterInput {
+  code: String!
+  confirm_password: String!
+  email: String!
+  first_name: String!
+  is_remember: Boolean
+  last_name: String!
+  password: String!
+}
+
+input JwtResetInput {
+  confirm_new_password: String!
+  email: String!
+  new_password: String!
+}
+
+input MailerConfirmInput {
+  code: String!
+  email: String!
+}
+
+input MailerVerifyInput {
+  email: String!
+  is_exist: Boolean
+  is_unique: Boolean
+}
+
+type Mutation {
+  googleAuth(code: String!): CurrentUser!
+  jwtLogin(input: JwtLoginInput!): CurrentUser!
+  jwtRegister(input: JwtRegisterInput!): CurrentUser!
+  jwtReset(input: JwtResetInput!): Boolean!
+  logout: Boolean!
+  mailerConfirm(input: MailerConfirmInput!): Boolean!
+  mailerVerify(input: MailerVerifyInput!): Boolean!
+}
+
+type Query {
+  currentUser: CurrentUser!
+}

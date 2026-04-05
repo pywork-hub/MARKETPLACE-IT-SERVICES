@@ -1,0 +1,6 @@
+fragment Banner on banner {
+	size
+	items {
+		...BannerItem
+	}
+}

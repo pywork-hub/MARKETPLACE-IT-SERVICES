@@ -1,0 +1,5 @@
+mutation JwtRegister($input: JwtRegisterInput!) {
+	jwtRegister(input: $input) {
+		...CurrentUser
+	}
+}

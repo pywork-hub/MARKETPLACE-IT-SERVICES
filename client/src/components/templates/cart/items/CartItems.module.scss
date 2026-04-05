@@ -1,0 +1,137 @@
+.items {
+	@apply pb-6 px-7 flex flex-col gap-6;
+}
+.item {
+	@apply flex gap-3;
+}
+.media {
+	@apply relative w-full h-full flex overflow-hidden;
+	min-width: 200px;
+	max-width: 200px;
+	border-radius: 4px;
+}
+.link {
+	@apply w-full h-full relative;
+	padding-top: 120%;
+	border-radius: inherit;
+
+	> img,
+	> video {
+		@apply image-like-bg scale-105;
+	}
+}
+.unavailable,
+.off {
+	@apply uppercase py-1 px-2 absolute top-2 left-2 z-1 font-bold text-white;
+	font-size: 10px;
+	border-radius: 4px;
+}
+.unavailable {
+	background-color: rgb(238, 14, 14);
+}
+.off {
+	background-color: #9cbb14;
+}
+.details {
+	@apply w-full flex flex-col justify-between overflow-hidden;
+}
+.box {
+	@apply mb-4;
+}
+.category {
+	@apply uppercase font-semibold mb-1.5;
+	font-size: 13px;
+	letter-spacing: 0.2px;
+	color: #a1a1a0;
+}
+.name {
+	@apply text-ellipsis font-semibold mb-2.5;
+}
+.stock {
+	@apply flex items-center gap-1.5 leading-none mb-2.5 font-medium;
+	font-size: 13px;
+
+	&.green {
+		color: #38c135;
+
+		.indicator {
+			background-color: #64d962;
+		}
+	}
+
+	&.red {
+		color: #f41a37;
+
+		.indicator {
+			background-color: #f41a37;
+		}
+	}
+
+	> span {
+		@apply text-ellipsis;
+	}
+}
+.indicator {
+	@apply min-w-2.5 max-w-2.5 min-h-2.5 max-h-2.5 rounded-full;
+}
+.rating {
+	@apply flex mb-2;
+
+	> svg {
+		@apply min-w-5 max-w-5 min-h-5 max-h-5;
+	}
+}
+.price {
+	@apply flex items-center gap-3;
+}
+.original {
+	@apply font-bold;
+	font-size: 18px;
+}
+.sale {
+	@apply font-medium line-through;
+	color: #a1a1a0;
+}
+.actions {
+	@apply flex items-center justify-between;
+}
+.remove {
+	@apply w-10 h-10 flex items-center justify-center rounded-full transition-colors;
+	background-color: #f5f5f5;
+
+	> svg {
+		@apply w-5 h-5;
+	}
+
+	&:hover {
+		background-color: #ebebeb;
+	}
+}
+.quantity {
+	@apply relative py-3 pl-3 flex items-center gap-1 transition-colors;
+	border-radius: 4px;
+
+	> span {
+		@apply font-bold;
+		font-size: 15px;
+	}
+
+	> svg {
+		@apply w-5 h-5;
+		stroke-width: 2.5px;
+	}
+
+	&:hover {
+		color: #434343;
+	}
+}
+.select {
+	@apply cursor-pointer absolute top-0 bottom-0 left-0 right-0 appearance-none opacity-0 bg-transparent;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+
+	> option {
+		@apply font-normal;
+		font-size: 14px;
+	}
+}

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+
+* {
+	scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+ul,
+li {
+	@apply list-none;
+}
+
+li {
+	@apply flex;
+}
+
+textarea,
+textarea:focus,
+input,
+input:focus {
+	outline: none;
+}
+
+body {
+	@apply min-h-screen font-inter flex flex-col leading-md;
+	font-size: 16px;
+	color: #22201d;
+}
+
+main {
+	flex: 1;
+}

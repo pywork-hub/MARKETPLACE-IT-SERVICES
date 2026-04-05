@@ -1,0 +1,5 @@
+query DirectusPage($slug: String!) {
+	page(filter: { slug: { _eq: $slug } }) {
+		...Page
+	}
+}

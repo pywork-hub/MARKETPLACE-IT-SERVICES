@@ -1,0 +1,39 @@
+.box {
+	@apply text-center mx-auto mb-10 flex flex-col items-center gap-2;
+	max-width: 800px;
+}
+.heading {
+	@apply text-ellipsis font-semibold;
+	font-size: 36px;
+}
+.description {
+	@apply leading-xl;
+	font-size: 15px;
+	color: #4b4b4a;
+}
+.items {
+	@apply flex items-start flex-wrap;
+
+	&.lg .item {
+		max-width: 20%;
+	}
+
+	&.md {
+		@apply gap-5;
+
+		.item {
+			max-width: calc(20% - 16px);
+			border-radius: 15px;
+		}
+	}
+}
+.dots {
+	@apply w-full pt-8 flex items-center justify-center gap-2;
+}
+.dot {
+	@apply min-w-3.5 max-w-3.5 min-h-3.5 max-h-3.5 border-2 border-blue bg-transparent rounded-full cursor-pointer transition-colors;
+
+	&.current {
+		@apply bg-blue cursor-default;
+	}
+}

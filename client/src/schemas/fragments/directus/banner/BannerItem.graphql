@@ -1,0 +1,11 @@
+fragment BannerItem on banner_item {
+	caption
+	heading
+	description
+	button {
+		...Button
+	}
+	file {
+		...File
+	}
+}

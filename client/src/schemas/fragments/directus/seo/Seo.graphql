@@ -1,0 +1,5 @@
+fragment Seo on seo {
+	title
+	description
+	is_index
+}

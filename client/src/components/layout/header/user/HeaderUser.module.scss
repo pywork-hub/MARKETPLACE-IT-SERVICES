@@ -1,0 +1,55 @@
+.toggle {
+	@apply relative min-w-11 max-w-11 min-h-11 max-h-11 rounded-full ml-3 border;
+	border-color: #dedfe4;
+
+	> img {
+		@apply image-like-bg;
+	}
+}
+.popup {
+	@apply absolute bottom-0 bg-white;
+	min-width: 250px;
+	max-width: 250px;
+	font-size: 15px;
+	transform: translateY(calc(100% + 5px));
+	border-radius: 10px;
+	box-shadow:
+		0 0 40px -6px rgba(0, 3, 40, 0.12),
+		0 0 16px 0 rgba(0, 3, 40, 0.08);
+}
+.name,
+.link {
+	@apply px-6;
+}
+.name {
+	@apply text-ellipsis py-3 font-medium;
+}
+.link {
+	@apply h-12 flex items-center border-t transition-colors;
+	border-top-color: #dedfe4;
+
+	&:hover {
+		@apply bg-blue/10;
+	}
+
+	> svg {
+		stroke-width: 1.5px;
+	}
+
+	> span {
+		@apply text-ellipsis;
+	}
+}
+.link,
+.logout {
+	@apply w-full gap-2.5;
+
+	> svg {
+		@apply min-w-6 max-w-6 min-h-6 max-h-6;
+	}
+}
+.logout {
+	@apply btn-blue h-11 font-medium;
+	border-bottom-left-radius: inherit;
+	border-bottom-right-radius: inherit;
+}
